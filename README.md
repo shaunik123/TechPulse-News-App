@@ -1,30 +1,46 @@
-# TechPulse News App
+# 📰 Tech Pulse — News Aggregator Web App
 
-*Automatically synced with your [v0.app](https://v0.app) deployments*
+Tech Pulse is a modern, responsive **Next.js-based news aggregator** that brings you the latest and most relevant updates from across the world — all in one place.  
+It uses the **News API** to fetch real-time articles and organizes them into multiple categories for a seamless reading experience.
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/shaunikv123-3256s-projects/v0-tech-pulse-news-app)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.app-black?style=for-the-badge)](https://v0.app/chat/pX77m5SrefF)
+---
 
-## Overview
+## 🚀 Features
 
-This repository will stay in sync with your deployed chats on [v0.app](https://v0.app).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.app](https://v0.app).
+- 🧠 **AI, Cybersecurity & Tech News** — Stay up-to-date with the latest in technology and innovation.  
+- 🗞️ **Multiple Categories** — Browse through Technology, Business, Science, Sports, Health, and more.  
+- 🔍 **Smart Search** — Instantly find news articles based on your interests or keywords.  
+- 💾 **Save & Share** — Bookmark your favorite articles and share them easily.  
+- 🌗 **Dark/Light Mode** — Switch themes for a comfortable reading experience.  
+- ⚡ **Fast & Responsive** — Built with **Next.js** and **Tailwind CSS** for high performance and smooth transitions.  
+- 🌍 **Real-Time Updates** — Pulls the latest stories using the **News API**.  
+- 📱 **Fully Responsive** — Optimized for mobile, tablet, and desktop users.  
 
-## Deployment
+---
 
-Your project is live at:
+## 🧩 Tech Stack
 
-**[https://vercel.com/shaunikv123-3256s-projects/v0-tech-pulse-news-app](https://vercel.com/shaunikv123-3256s-projects/v0-tech-pulse-news-app)**
+- **Framework:** [Next.js](https://nextjs.org/)  
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/)  
+- **Animations:** [Framer Motion](https://www.framer.com/motion/)  
+- **Data Source:** [News API](https://newsapi.org/)  
+- **Language:** TypeScript / JavaScript  
 
-## Build your app
+---
 
-Continue building your app on:
+🧠 Future Enhancements
 
-**[https://v0.app/chat/pX77m5SrefF](https://v0.app/chat/pX77m5SrefF)**
+🔔 Push notifications for trending topics
 
-## How It Works
+🧭 Personalized feeds based on user preferences
 
-1. Create and modify your project using [v0.app](https://v0.app)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
+🧾 User authentication and cloud sync for saved articles
+
+🌦️ Weather & location-based news widget
+
+📸 Preview
+![alt text](image.png)
+
+🧑‍💻 Author
+Shaunik Virdi
+Built as part of a React + Next.js learning and UI experimentation project.
